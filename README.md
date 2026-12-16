@@ -44,6 +44,23 @@ Images are limited to **1 MB each**. Use **Add Image** to import a direct public
 
 Bring your own authorized platform credentials. API fees, token expiry, permissions, and account eligibility still apply.
 
+## To do
+
+- [ ] **TikTok integration**
+  - [ ] Register a TikTok developer app with Login Kit and the Content Posting API (`video.publish` scope).
+  - [ ] Connect accounts with OAuth 2.0 and refresh access tokens before they expire.
+  - [ ] Publish videos (and photo posts) with Direct Post, using file upload so the server can stay private.
+  - [ ] Show the creator's allowed privacy levels and posting limits in the composer.
+  - [ ] Pass TikTok's app audit; until then, unaudited apps can only post privately (say so in the Setup Guide).
+  - [ ] Setup Guide, tests with mocked requests, and the README platform table.
+- [ ] **Pinterest integration**
+  - [ ] Register a Pinterest developer app (API v5) with the `boards:read` and `pins:write` scopes.
+  - [ ] Connect accounts with OAuth 2.0 and refresh access tokens.
+  - [ ] Pick a board per account (and an optional section) when connecting or composing.
+  - [ ] Create image Pins with a title, description, destination link and alt text; video Pins after that.
+  - [ ] Apply for Standard access; Trial access limits what apps can publish.
+  - [ ] Setup Guide, tests with mocked requests, and the README platform table.
+
 ## Run locally or on your server
 
 Requires **Python 3.11+ on Linux or macOS**.
